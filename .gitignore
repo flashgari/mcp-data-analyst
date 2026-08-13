@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/sales.db
+data/*.db-*
+.DS_Store
